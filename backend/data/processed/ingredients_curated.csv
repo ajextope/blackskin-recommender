@@ -1,0 +1,82 @@
+ingredient_name,category,molecular_weight,logp,tpsa,h_donors,h_acceptors,rotatable_bonds,ewg_score,known_irritant,known_sensitizer,hyperpigmentation_risk,black_skin_note,sensitive_label,mw_normalized,logp_normalized,tpsa_normalized,lipophilicity_flag,high_ewg_flag,dual_risk_flag,molecular_complexity,ingredient_id
+Water,Solvent,18.0,-1.38,20.2,2,1,0,1,0,0,0,"Universal solvent, generally safe",0,-1.4601862844115827,-0.9571561684242076,-0.7814190963054154,0,0,0,3,ING0001
+Glycerin,Humectant,92.1,-1.76,60.7,3,3,2,1,0,0,0,Well-tolerated humectant,0,-1.0047028710775516,-1.0561656685724035,0.06527311714085064,0,0,0,8,ING0002
+Niacinamide,Active/Vitamin,122.1,-0.38,58.9,1,3,1,1,0,0,0,Beneficial for hyperpigmentation,0,-0.8202966308613447,-0.6966048522447452,0.027642352098794284,0,0,0,5,ING0003
+Hyaluronic Acid,Humectant,401.3,-3.02,208.0,8,12,10,1,0,0,0,Highly compatible,0,0.8959107780841544,-1.3844603269585258,3.1447240564157886,0,0,0,30,ING0004
+Shea Butter,Emollient,890.5,13.2,57.5,1,3,35,1,0,0,0,"Traditional African moisturizer, safe for dark skin",0,3.902961868543102,2.8416820214723533,-0.0016260207116938952,1,0,0,39,ING0005
+Jojoba Oil,Emollient,592.6,12.8,46.5,0,2,38,1,0,0,0,"Non-comedogenic, well-suited for dark skin",0,2.0718079031961674,2.7374614950005687,-0.23159180707981555,1,0,0,40,ING0006
+Centella Asiatica Extract,Botanical,488.7,1.5,146.0,6,9,5,1,0,0,0,"Anti-inflammatory, soothing for melanin-rich skin",0,1.4331476245807038,-0.20676837782735605,1.8485532605227395,0,0,0,20,ING0007
+Ceramide NP,Skin Barrier,583.9,10.5,75.7,3,3,30,1,0,0,0,"Supports skin barrier, safe for all skin tones",0,2.018330093533467,2.138193467787805,0.3788628258246529,1,0,0,36,ING0008
+Vitamin E (Tocopherol),Antioxidant,430.7,10.9,29.5,1,2,12,1,0,0,0,"Antioxidant, protective against UV",0,1.076628893496037,2.24241399425959,-0.5869934769214581,1,0,0,15,ING0009
+Aloe Vera Extract,Botanical,162.1,-1.2,100.1,6,6,2,1,0,0,0,"Soothing, very compatible with dark skin",0,-0.5744216439064022,-0.9102569315119043,0.8889687519503043,0,0,0,14,ING0010
+Panthenol (Vitamin B5),Conditioning,205.3,-1.1,87.9,4,5,5,1,0,0,0,"Moisturizing, barrier support",0,-0.30887665799506414,-0.8842017998939582,0.6339157888874788,0,0,0,14,ING0011
+Zinc Oxide,UV Filter/Mineral,81.4,0.0,0.0,0,1,0,1,0,0,0,"Physical UV filter, safe and non-irritating",0,-1.0704744300879987,-0.5975953520965496,-1.2037199039996025,0,0,0,1,ING0012
+Titanium Dioxide,UV Filter/Mineral,79.9,0.0,0.0,0,2,0,1,0,0,0,Physical UV filter; use nano-free for dark skin to avoid white cast,0,-1.079694742098809,-0.5975953520965496,-1.2037199039996025,0,0,0,2,ING0013
+Squalane,Emollient,422.8,9.8,0.0,0,0,20,1,0,0,0,"Lightweight, non-comedogenic, excellent for dark skin",0,1.0280685835724361,1.9558075464621818,-1.2037199039996025,1,0,0,20,ING0014
+Dimethicone,Silicone/Emollient,162.4,2.5,9.2,0,1,2,2,0,0,0,"Skin protectant, generally safe",0,-0.5725775815042401,0.05378293835210631,-1.011384882673537,0,0,0,3,ING0015
+Allantoin,Soothing,158.1,-1.5,119.2,5,5,1,1,0,0,0,"Soothing and healing, excellent for sensitive dark skin",0,-0.5990091426018964,-0.9884223263657431,1.2882729810076794,0,0,0,11,ING0016
+Rose Hip Oil,Emollient,278.4,5.1,37.3,1,2,15,2,0,0,0,"Good for hyperpigmentation, overall safe",0,0.14045988066509318,0.7312163604187083,-0.423926828405881,1,0,0,18,ING0017
+Vitamin C (Ascorbic Acid),Antioxidant/Active,176.1,-1.85,107.2,5,6,1,1,0,0,0,Brightening for dark spots - very beneficial for Black skin,0,-0.4883653984721723,-1.079615287028555,1.0374012140606377,0,0,0,12,ING0018
+Kojic Acid,Brightening,142.1,-0.8,70.2,3,4,1,2,0,0,1,"Brightening, generally safe at low concentrations",0,-0.6973591373838735,-0.8060364050401195,0.26387993264059206,0,0,0,8,ING0019
+Azelaic Acid,Active,188.2,1.9,74.6,2,4,5,2,0,0,0,"Addresses hyperpigmentation, acne safe for dark skin",0,-0.4139882149183022,-0.10254785135557112,0.35586624718784055,0,0,0,11,ING0020
+Sodium Hyaluronate,Humectant,403.3,-4.2,216.0,9,13,10,1,0,0,0,"High-safety humectant, universally well-tolerated",0,0.9082045274319015,-1.6919108800502916,3.31197190104715,0,0,0,32,ING0021
+Colloidal Oatmeal,Soothing,300.3,-0.5,130.0,6,8,3,1,0,0,0,"FDA-approved skin protectant, excellent for atopic skin common in dark tones",0,0.2750764360229245,-0.7278710101862808,1.514057571260017,0,0,0,17,ING0022
+Green Tea Extract,Antioxidant,458.4,1.42,197.4,8,11,6,1,0,0,0,"Anti-inflammatory antioxidant, broadly safe",0,1.2468973219623347,-0.22761248312171303,2.9231206622792354,0,0,0,25,ING0023
+Retinol (Vitamin A),Active/Retinoid,286.5,6.2,20.2,1,1,6,2,0,0,1,Risk of post-inflammatory hyperpigmentation if overused on dark skin,0,0.1902495655234692,1.0178228082161171,-0.7814190963054154,1,0,0,8,ING0024
+Licorice Root Extract,Brightening,418.4,2.9,120.6,5,8,5,1,0,0,0,"Addresses hyperpigmentation, well-tolerated",0,1.0010223350073921,0.15800346482389124,1.3175413538181675,0,0,0,18,ING0025
+Salicylic Acid,Exfoliant/BHA,138.1,2.26,57.5,2,3,1,4,1,0,1,Can cause dryness; risk of PIH on darker skin at high %,1,-0.7219466360793677,-0.008749377530964705,-0.0016260207116938952,0,0,0,6,ING0026
+Benzoyl Peroxide,Acne Treatment,242.2,3.43,52.6,0,4,0,6,1,0,1,Strong irritant; bleaching risk on dark skin,1,-0.08205698252912975,0.29609566239900637,-0.1040653255484026,0,0,0,4,ING0027
+Hydroquinone,Depigmenting Agent,110.1,0.59,40.5,2,2,0,8,1,1,1,Ochronosis risk in Black skin with prolonged use — HIGH RISK,1,-0.8940591269478275,-0.4438700755506668,-0.35702769055333644,0,1,1,4,ING0028
+Lactic Acid,AHA/Exfoliant,90.1,-0.72,57.5,2,3,1,4,1,0,1,Risk of PIH if used at high concentration on darker skin,1,-1.0169966204252987,-0.7851922997457625,-0.0016260207116938952,0,0,0,6,ING0029
+Glycolic Acid,AHA/Exfoliant,76.1,-1.11,57.5,2,3,1,5,1,0,1,High PIH risk on Fitzpatrick IV-VI; use with caution,1,-1.1030528658595287,-0.8868073130557528,-0.0016260207116938952,0,0,0,6,ING0030
+Tretinoin (Retinoic Acid),Retinoid,300.4,6.3,37.3,1,2,6,7,1,0,1,Rx only; irritation + PIH risk high for Black skin,1,0.2756911234903116,1.0438779398340632,-0.423926828405881,1,1,0,9,ING0031
+Cinnamic Aldehyde,Fragrance/Flavour,132.2,1.9,17.1,0,1,3,7,1,1,0,Top fragrance allergen; sensitization risk,1,-0.7582131966552218,-0.10254785135557112,-0.8462276361000679,0,1,1,4,ING0032
+Linalool,Fragrance,154.2,2.97,20.2,1,1,4,6,1,1,0,Common fragrance allergen; skin sensitizer,1,-0.6229819538300034,0.17624205695645367,-0.7814190963054154,0,0,1,6,ING0033
+Limonene,Fragrance,136.2,4.58,0.0,0,0,2,6,1,1,0,Auto-oxidizes into potent sensitizer,1,-0.7336256979597275,0.5957296760053881,-1.2037199039996025,1,0,1,2,ING0034
+Eugenol,Fragrance/Preservative,164.2,2.4,29.5,1,2,3,7,1,1,0,Strong skin sensitizer in fragrance blends,1,-0.5615132070912677,0.027727806734160056,-0.5869934769214581,0,1,1,6,ING0035
+Isoeugenol,Fragrance,164.2,2.7,29.5,1,2,3,8,1,1,0,Restricted fragrance allergen,1,-0.5615132070912677,0.10589320158799884,-0.5869934769214581,0,1,1,6,ING0036
+Formaldehyde,Preservative,30.0,0.35,17.1,0,1,0,10,1,1,0,Carcinogen and strong sensitizer,1,-1.3864237883251,-0.5064023914337377,-0.8462276361000679,0,1,1,1,ING0037
+DMDM Hydantoin,Preservative/Formaldehyde Releaser,188.2,-1.3,95.6,2,5,3,8,1,1,0,Releases formaldehyde; sensitization risk,1,-0.4139882149183022,-0.9363120631298507,0.7948918393451637,0,1,1,10,ING0038
+Imidazolidinyl Urea,Preservative/Formaldehyde Releaser,388.3,-3.2,195.7,8,10,5,7,1,1,0,Formaldehyde releaser; contact allergy risk,1,0.8160014073237981,-1.4313595638708292,2.8875804952950705,0,1,1,23,ING0039
+Quaternium-15,Preservative/Formaldehyde Releaser,251.1,-1.5,60.0,2,5,5,9,1,1,0,Strong formaldehyde releaser; high sensitization rate,1,-0.027349797931655,-0.9884223263657431,0.05063893073560648,0,1,1,12,ING0040
+Methylisothiazolinone (MIT),Preservative,115.2,0.44,42.5,0,2,1,9,1,1,0,Potent skin sensitizer; EU restricted in leave-on products,1,-0.8627100661110724,-0.48295277297758615,-0.31521572939549614,0,1,1,3,ING0041
+Methylchloroisothiazolinone (CMIT),Preservative,149.6,0.55,45.1,0,2,1,10,1,1,0,Very potent sensitizer; banned in many leave-on products,1,-0.6512575773298217,-0.45429212819784526,-0.26086017989030374,0,1,1,3,ING0042
+Parabens (Methylparaben),Preservative,152.2,1.96,46.5,1,3,2,4,0,1,0,Endocrine disruptor concerns; mild sensitizer,1,-0.6352757031777505,-0.08691477238480336,-0.23159180707981555,0,0,0,6,ING0043
+Propylparaben,Preservative,180.2,2.97,46.5,1,3,4,5,0,1,0,Endocrine disruption potential; moderate sensitizer,1,-0.4631632123092907,0.17624205695645367,-0.23159180707981555,0,0,0,8,ING0044
+Butylparaben,Preservative,194.2,3.57,46.5,1,3,5,6,1,1,0,Strongest endocrine concern among parabens,1,-0.37710696687506085,0.332572846664131,-0.23159180707981555,0,0,1,9,ING0045
+BHA (Butylated Hydroxyanisole),Antioxidant/Preservative,180.2,3.5,29.5,1,2,3,8,1,1,0,Suspected endocrine disruptor; carcinogen concern (IARC),1,-0.4631632123092907,0.31433425453156866,-0.5869934769214581,0,1,1,6,ING0046
+BHT (Butylated Hydroxytoluene),Antioxidant/Preservative,220.4,5.1,29.5,1,1,4,6,1,0,0,Skin irritant at higher concentrations,1,-0.21605885041957335,0.7312163604187083,-0.5869934769214581,1,0,0,6,ING0047
+Sodium Lauryl Sulfate (SLS),Surfactant/Cleanser,288.4,1.6,81.3,1,4,14,6,1,1,0,Harsh surfactant; disrupts barrier significantly in Black skin,1,0.20192862740382883,-0.1807132462094098,0.4959363170666056,0,0,1,19,ING0048
+Sodium Laureth Sulfate (SLES),Surfactant/Cleanser,420.6,0.8,93.1,1,6,18,4,1,0,0,Milder than SLS but still barrier-disruptive,1,1.0145454592899144,-0.38915429915297967,0.7426268878978634,0,0,0,25,ING0049
+Cocamidopropyl Betaine,Surfactant/Amphoteric,342.5,0.2,75.1,1,5,15,3,0,1,0,Amphoteric; sensitization from impurities (DMAPA),1,0.5344745472603888,-0.545485088860657,0.3663192374773006,0,0,0,21,ING0050
+Triclosan,Antimicrobial,289.5,4.76,29.5,1,2,3,7,1,0,0,Endocrine disruptor; banned from OTC antiseptics in US,1,0.2086901895450899,0.6426289129176912,-0.5869934769214581,1,1,0,6,ING0051
+Oxybenzone (Benzophenone-3),Chemical UV Filter,228.2,3.79,37.3,1,3,2,8,1,1,1,Potential endocrine disruptor; photoallergy risk on dark skin,1,-0.16811322796335965,0.38989413622361274,-0.423926828405881,0,1,1,6,ING0052
+Octinoxate (Octyl Methoxycinnamate),Chemical UV Filter,290.4,5.9,35.5,0,3,9,5,1,1,0,Endocrine disruptor concerns; photoallergy possible,1,0.21422237675157596,0.9396574133622784,-0.4615575934479372,1,0,1,12,ING0053
+Avobenzone,Chemical UV Filter,310.4,4.7,37.3,1,3,8,4,1,1,0,Photounstable; degrades to irritating compounds,1,0.33715987022904725,0.6269958339469235,-0.423926828405881,1,0,1,12,ING0054
+Coal Tar Dye (CI 77266),Colorant,500.1,5.2,25.0,0,2,8,10,1,1,1,Carcinogenic; linked to scalp conditions prominent in Black women,1,1.5032219958628625,0.7572714920366547,-0.6810703895265988,1,1,1,10,ING0055
+Lead Acetate,Colorant,325.3,0.0,80.6,0,4,2,10,1,1,1,Neurotoxic heavy metal; historically used in hair dyes,1,0.42874830286976356,-0.5975953520965496,0.48130213066136146,0,1,1,6,ING0056
+Mercury (Thimerosal),Preservative,404.8,1.8,28.5,0,2,3,10,1,1,1,Neurotoxic; banned in most countries but found in skin lighteners,1,0.9174248394427119,-0.12860298297351733,-0.6078994575003782,0,1,1,5,ING0057
+Talc (Uncoated),Filler/Absorbent,379.3,0.0,0.0,0,0,0,4,1,0,0,Asbestos contamination risk in uncoated talc,1,0.7606795352589361,-0.5975953520965496,-1.2037199039996025,0,0,0,0,ING0058
+Mineral Oil (Unrefined),Emollient,450.9,10.0,0.0,0,0,30,5,1,0,0,Comedogenic; pore-clogging risk for oily/dark skin,1,1.200795761908283,2.007917809698074,-1.2037199039996025,1,0,0,30,ING0059
+Petrolatum (Low Grade),Emollient/Occlusive,800.0,12.0,0.0,0,0,50,4,0,0,0,Occlusive; risk if not cosmetic-grade (PAH contamination),1,3.3466697105575443,2.5290204420569986,-1.2037199039996025,1,0,0,50,ING0060
+Artificial Fragrance (Mixed),Fragrance,200.0,3.5,30.0,1,2,5,8,1,1,0,Complex fragrance blends are top contact allergens globally,1,-0.34145509376659405,0.31433425453156866,-0.576540486631998,0,1,1,8,ING0061
+Phthalates (DBP),Plasticizer/Fragrance Solvent,278.3,4.5,52.6,0,4,10,8,1,1,0,Endocrine disruptors; reproductive toxicity concern,1,0.13984519319770605,0.574885570711031,-0.1040653255484026,1,1,1,14,ING0062
+"1,4-Dioxane",Contaminant (ethoxylated ingredients),88.1,-0.27,9.2,0,2,0,9,1,0,0,Carcinogenic contaminant in ethoxylated surfactants,1,-1.029290369773046,-0.6679442074650044,-1.011384882673537,0,1,0,2,ING0063
+Resorcinol,Depigmenting/Hair Dye,110.1,0.8,40.5,2,2,0,7,1,1,1,Skin sensitizer and thyroid disruptor; hair dye chemical,1,-0.8940591269478275,-0.38915429915297967,-0.35702769055333644,0,1,1,4,ING0064
+p-Phenylenediamine (PPD),Hair Dye,108.1,0.22,52.0,2,2,1,9,1,1,1,One of the strongest contact allergens; common in Black hair dye products,1,-0.9063528762955746,-0.5402740625370678,-0.11660891389575471,0,1,1,5,ING0065
+Thioglycolate (Ammonium),Hair Relaxer/Perm,109.1,-2.7,53.5,2,4,2,8,1,1,1,Used in relaxers; scalp irritation and sensitization in Black women,1,-0.9002060016217011,-1.3010839057810981,-0.0852499430273745,0,1,1,8,ING0066
+Sodium Hydroxide (High Conc),pH Adjuster/Relaxer,40.0,0.0,0.0,0,1,0,9,1,0,1,Chemical burns risk in lye-based relaxers used on Black hair,1,-1.3249550415863642,-0.5975953520965496,-1.2037199039996025,0,1,0,1,ING0067
+Toluene,Solvent,92.1,2.73,0.0,0,0,1,8,1,0,0,Neurotoxic solvent found in nail products,1,-1.0047028710775516,0.11370974107338265,-1.2037199039996025,0,1,0,1,ING0068
+Dibutyl Phthalate (DBP),Plasticizer,278.3,4.5,52.6,0,4,10,8,1,1,0,Reproductive toxin; found in nail products,1,0.13984519319770605,0.574885570711031,-0.1040653255484026,1,1,1,14,ING0069
+Formaldehyde Resin,Nail Hardener,200.1,1.2,60.0,2,4,3,8,1,1,0,Allergen in nail products; sensitization,1,-0.34084040629920676,-0.28493377268119474,0.05063893073560648,0,1,1,9,ING0070
+Camphor (High Conc),Active,152.2,2.38,17.1,0,1,2,5,1,0,0,Irritant at high concentrations; neurotoxic concerns,1,-0.6352757031777505,0.022516780410570803,-0.8462276361000679,0,0,0,3,ING0071
+Hydroquinone Monobenzyl Ether,Depigmenting,200.2,3.1,29.5,1,2,3,9,1,1,1,Causes leukoderma (white spots) in dark skin — SEVERE RISK,1,-0.34022571883181946,0.21011372805978373,-0.5869934769214581,0,1,1,6,ING0072
+Arbutin (High Conc Beta),Brightening,272.3,-1.4,99.4,5,6,3,3,0,0,1,Generally safe but can convert to hydroquinone at high conc,1,0.10296394515446466,-0.9623671947477969,0.8743345655450605,0,0,0,14,ING0073
+Kojic Dipalmitate,Brightening,536.8,10.8,69.4,1,4,30,2,0,0,0,Stable kojic acid ester — safer form for dark skin brightening,0,1.728812296394022,2.216358862641644,0.247155148177456,1,0,0,35,ING0074
+Ascorbyl Glucoside,Vitamin C Derivative,338.3,-1.5,130.0,8,9,4,1,0,0,0,"Stable vitamin C form, safe and effective for dark skin",0,0.5086576736301199,-0.9884223263657431,1.514057571260017,0,0,0,21,ING0075
+Tranexamic Acid,Brightening Active,157.2,-2.1,63.3,2,4,4,1,0,0,0,"Emerging brightening ingredient, excellent safety for Black skin",0,-0.6045413298083827,-1.1447531160734206,0.11962866664604292,0,0,0,10,ING0076
+Alpha-Arbutin,Brightening,272.3,-1.2,99.4,5,6,3,2,0,0,0,Safer depigmenting option than hydroquinone for dark skin,0,0.10296394515446466,-0.9102569315119043,0.8743345655450605,0,0,0,14,ING0077
+Bakuchiol,Natural Retinol Alternative,256.4,5.8,29.5,1,1,8,1,0,0,0,"Gentler retinol alternative, lower PIH risk for dark skin",0,0.005228637839874786,0.913602281744332,-0.5869934769214581,1,0,0,10,ING0078
+Zinc PCA,Sebum Regulator,255.6,1.5,78.5,1,4,5,1,0,0,0,Addresses oiliness without irritation,0,0.00031113810077603967,-0.20676837782735605,0.43739957144562924,0,0,0,10,ING0079
+Ferulic Acid,Antioxidant,194.2,1.5,66.8,2,4,3,1,0,0,0,Boosts vitamin C stability; anti-melanogenic benefit,0,-0.37710696687506085,-0.20676837782735605,0.19279959867226343,0,0,0,9,ING0080
+Resveratrol,Antioxidant,228.2,2.9,60.7,3,3,3,1,0,0,0,Antioxidant with emerging skin-brightening benefit,0,-0.16811322796335965,0.15800346482389124,0.06527311714085064,0,0,0,9,ING0081

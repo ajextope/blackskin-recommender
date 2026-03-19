@@ -1,0 +1,118 @@
+{
+  "best_model": "RandomForest",
+  "feature_columns": [
+    "molecular_weight",
+    "logp",
+    "tpsa",
+    "h_donors",
+    "h_acceptors",
+    "rotatable_bonds",
+    "ewg_score",
+    "known_irritant",
+    "known_sensitizer",
+    "hyperpigmentation_risk",
+    "lipophilicity_flag",
+    "high_ewg_flag",
+    "dual_risk_flag",
+    "molecular_complexity",
+    "mw_normalized",
+    "logp_normalized",
+    "tpsa_normalized"
+  ],
+  "target_column": "sensitive_label",
+  "classes": [
+    "safe",
+    "sensitive"
+  ],
+  "all_results": [
+    {
+      "model": "RandomForest",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "cv_f1_mean": 1.0,
+      "cv_f1_std": 0.0,
+      "feature_importance": {
+        "tpsa": 0.02896,
+        "h_donors": 0.01741,
+        "h_acceptors": 0.0168,
+        "ewg_score": 0.39027,
+        "known_irritant": 0.26564,
+        "known_sensitizer": 0.0909,
+        "hyperpigmentation_risk": 0.01541,
+        "lipophilicity_flag": 0.00563,
+        "high_ewg_flag": 0.05433,
+        "dual_risk_flag": 0.04775,
+        "molecular_complexity": 0.03749,
+        "tpsa_normalized": 0.02943
+      }
+    },
+    {
+      "model": "SVM",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "cv_f1_mean": 0.9895,
+      "cv_f1_std": 0.0211,
+      "feature_importance": {}
+    },
+    {
+      "model": "GradientBoosting",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "cv_f1_mean": 1.0,
+      "cv_f1_std": 0.0,
+      "feature_importance": {
+        "tpsa": 0.0,
+        "h_donors": 0.0,
+        "h_acceptors": 0.0,
+        "ewg_score": 1.0,
+        "known_irritant": 0.0,
+        "known_sensitizer": 0.0,
+        "hyperpigmentation_risk": 0.0,
+        "lipophilicity_flag": 0.0,
+        "high_ewg_flag": 0.0,
+        "dual_risk_flag": 0.0,
+        "molecular_complexity": 0.0,
+        "tpsa_normalized": 0.0
+      }
+    }
+  ]
+}
